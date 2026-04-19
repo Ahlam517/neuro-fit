@@ -1,0 +1,291 @@
+/* ================= TABLET ================= */
+@media (max-width: 1024px) {
+
+  .container{
+    width: 90%;
+  }
+
+  /* navbar */
+  nav .container{
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav .links ul,
+  nav .contact ul{
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  /* main */
+  .overlay h1{
+    font-size: 32px;
+  }
+
+  .main .caption{
+    width: 80%;
+  }
+
+  /* imgs */
+  .imgs img{
+    width: 50%;
+  }
+
+  /* team */
+  .team .card{
+    width: 45%;
+  }
+
+  /* who we are */
+  .who-we-are .items{
+    flex-direction: column;
+  }
+
+  .who-we-are .items figure,
+  .who-we-are .items .caption{
+    width: 100%;
+  }
+
+  /* services */
+  .services .container .items{
+    flex-direction: column;
+  }
+
+  .services .container .items .one,
+  .services .container .items .two{
+    width: 100%;
+  }
+
+  /* contact */
+  .contact .contr{
+    flex-direction: column;
+  }
+
+  .contact .contr figure,
+  .contact .contr form{
+    width: 100%;
+  }
+
+  /* footer */
+  footer .back .container{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  footer .back .item{
+    width: 100%;
+  }
+}
+
+
+
+
+
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+
+  /* navbar */
+ 
+  nav .links ul,
+  nav .contact ul{
+    display:none;
+  }
+
+
+  /* main */
+  .overlay h1{
+    font-size: 24px;
+    line-height: 1.4;
+  }
+
+  .main .container {
+    margin-top:95px;
+  }
+  .buttons{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .btn{
+    width: 100%;
+    margin: 0;
+  }
+
+  .main .caption{
+    width: 100%;
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .space{
+    margin-left: 10px;
+  }
+
+  /* imgs */
+  .imgs img{
+    width: 100%;
+    padding:30px 0;
+  }
+
+  /* team */
+  .team .content{
+    flex-direction: column;
+  }
+.team h2, .who-we-are .items .caption h2, .services h2,.read h2,.contact h2{
+    font-size:24px;
+}
+
+  .team .card{
+    width: 100%;
+  }
+
+.team .video::after{
+    content:"";
+    position:absolute;
+    width:100%;
+    top:65%;
+    left:0;
+    background-color:#cdb255;
+    height:20%;
+}
+.team .card{
+    padding:0px;
+}
+.team .card .card-content{
+    padding-right:0px;
+}
+  /* who we are */
+ .who-we-are .items figure .img-small{
+    width:50%;
+    top:60%;
+    right:70%;
+}
+.who-we-are .items figure .card{
+    width:40%;
+    border-radius:20px;
+    top:10%;
+    right:75%;
+}
+.who-we-are .items figure .card .circle{
+   display:none;
+}
+.who-we-are .items figure .card span{
+    font-size:15px;
+}
+  .who-we-are .items .caption{
+    padding: 20px;
+  }
+  .who-we-are .items .caption,
+  .who-we-are .items figure
+  {
+   margin: 0px;
+  }
+  .who-we-are .items .caption .caption-content .content{
+    width: 100%;
+  }
+
+  .who-we-are .items .caption .caption-content .content p{
+    padding:0;
+  }
+  .who-we-are .items .caption{
+    padding:20px 0;
+  }
+  /* services */
+  
+/* services */
+.services{
+    padding:50px 0;
+    min-height:auto; /* مهم */
+}
+
+/* نخلي overlay طبيعي */
+.services .overlay{
+    position: relative;
+}
+
+/* العناصر تحت بعض */
+.services .container .items{
+    flex-direction: column;
+}
+
+/* الكروت تاخد عرض كامل */
+.services .container .items .one{
+    width:100%;
+    flex-direction: column;
+    gap:15px;
+}
+
+/* كل كارت يبقى full width */
+.services .container .items .one .item{
+    width:100%;
+    height:auto; /* مهم جدا */
+}
+
+/* الصورة تحت الكروت */
+.services .container .items .two{
+    width:100%;
+    margin-top:20px;
+}
+
+/* الصورة تبقى responsive */
+.services .container .items .two img{
+    width:100%;
+    height:auto;
+    margin-top:0;
+}
+
+  /* read */
+  .read .container .contr{
+    flex-direction: column;
+  }
+
+  .read .container .contr .right,
+  .read .container .contr .left{
+    width: 100%;
+  }
+  .read .container .contr .right figure img{
+    height:300px;
+  }
+  .read .container .contr .left .item{
+     flex-direction: column;
+  }
+  .read .container .contr .left .item figure,
+  .read .container .contr .left .item .caption{
+    width:100%;
+    margin:0;
+}
+
+  /* contact */
+  .contact .contr form{
+    padding:20px 0px;
+  }
+  form label{
+    font-size: 16px;
+  }
+
+  form input,
+form textarea{
+  width:100%;
+  padding:10px ;
+}
+  button{
+    font-size: 14px;
+  }
+
+
+  /* footer */
+  footer .back .container{
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  footer .back .item{
+    width: 100%;
+  }
+  footer .margin{
+    margin-right:0;
+}
+}
